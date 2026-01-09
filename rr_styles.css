@@ -1,0 +1,38 @@
+    p {
+                color: black;
+                font-size: 15px;
+                font-family: 'courier';
+            }
+            #nice{
+                color: white;
+                background-color:rgb(36, 84, 255);
+            }
+            .good {
+                font-size: 180%;
+            }
+    h1 {
+        font-family: 'Courier';
+    }
+    h2 {
+        color: black;
+        font-size: 140%;
+        font-family: 'courier';
+    }
+    summary {
+            color: hsl(0, 0, 75);
+            font-size: 15px;
+            font-family: 'courier';
+            font-weight: bold;
+    }
+.container {
+  display: flex;
+  background-color: white;
+    }
+.container div {
+    background-color: white;
+    margin: auto;
+    padding: 10px;
+    color: black;
+    font-size: 15px;
+    font-family: 'courier';
+}
